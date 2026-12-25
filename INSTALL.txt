@@ -1,0 +1,48 @@
+mod-turtle-content - QUICK INSTALL (version 1, December 25, 2026)
+======================================================================
+
+BEFORE YOU START
+   - Close the server and the game.
+   - Back up your acore_world database.
+   - Back up patch-y.mpq, patch-z.mpq and patch-r.mpq from your WoW Data
+     folder, if you already have them.
+   - Keep a copy of your old mod-turtle-content folder, if you have one.
+     Store it somewhere OTHER than "modules".
+
+1. MODULE
+   Copy the "mod-turtle-content" folder into the "modules" folder of your
+   AzerothCore source (it replaces the old one).
+
+2. BUILD
+   Run CMake again, then build as usual.
+   (Already built the December 8 or 9, 2026 version? Skip this step:
+   the program is the same.)
+
+3. SERVER MAPS (maps, vmaps, mmaps)
+   Double-click:  mod-turtle-content\server-data\INSTALLER-CARTES.bat
+   - It finds your server's Data folder. If it cannot find it, paste the path.
+   - Type YES. It keeps a copy of everything it replaces.
+   The maps are ready-made: nothing to build, no Python needed.
+
+4. CLIENT (every player)
+   - Copy these 3 files from  mod-turtle-content\client  into the Data folder
+     of WoW 3.3.5a:   patch-y.mpq   patch-z.mpq   patch-r.mpq
+   - WARNING: if your Data folder already has a patch-x.mpq (HD client),
+     use the patch-z.mpq from  client\OPTION-CLIENT-HD  instead.
+   - Delete the WoW Cache folder.
+   - No WowTurtle.exe yet? Copy the 2 files from  client\WowTurtle_patcher
+     next to Wow.exe, then double-click PATCHER_WowTurtle.bat.
+     From then on, play with WowTurtle.exe.
+
+5. START
+   Start the server: the module's SQL files are applied automatically.
+   The first start takes longer. If something goes wrong, check Errors.log.
+
+UNDO
+   - Close the server and the game.
+   - Double-click:  server-data\ANNULER-CARTES.bat
+   - Restore your copy of the acore_world database, your old module folder and
+     your old patches.
+   - No module before? Remove it from the modules folder and rebuild.
+
+More details: README.md

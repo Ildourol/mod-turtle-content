@@ -1,0 +1,48 @@
+mod-turtle-content - INSTALLATION RAPIDE (version 1, 25 decembre 2026)
+======================================================================
+
+AVANT
+   - Ferme le serveur et le jeu.
+   - Fais une copie de ta base acore_world.
+   - Fais une copie des fichiers patch-y.mpq, patch-z.mpq et patch-r.mpq
+     de ton dossier Data de WoW, si tu les as deja.
+   - Garde une copie de ton ancien dossier mod-turtle-content, si tu l'as deja.
+     Range-la AILLEURS que dans "modules".
+
+1. MODULE
+   Copie le dossier "mod-turtle-content" dans le dossier "modules" de tes
+   sources AzerothCore (il remplace l'ancien).
+
+2. COMPILATION
+   Relance CMake, puis compile comme d'habitude.
+   (Tu avais deja compile la version du 8 ou du 9 decembre 2026 ? Saute cette
+   etape : le programme est le meme.)
+
+3. CARTES DU SERVEUR (maps, vmaps, mmaps)
+   Double-clique :  mod-turtle-content\server-data\INSTALLER-CARTES.bat
+   - Il trouve le dossier Data de ton serveur. S'il ne le trouve pas, colle-le.
+   - Tape OUI. Il garde une copie de ce qu'il remplace.
+   Les cartes sont deja faites : rien a construire, pas besoin de Python.
+
+4. CLIENT (chaque joueur)
+   - Copie ces 3 fichiers de  mod-turtle-content\client  dans le dossier Data
+     de WoW 3.3.5a :   patch-y.mpq   patch-z.mpq   patch-r.mpq
+   - ATTENTION : si ton dossier Data contient deja un patch-x.mpq (client HD),
+     prends le patch-z.mpq du dossier  client\OPTION-CLIENT-HD  a la place.
+   - Supprime le dossier Cache de WoW.
+   - Pas encore de WowTurtle.exe ? Copie les 2 fichiers de
+     client\WowTurtle_patcher  a cote de Wow.exe, puis double-clique
+     PATCHER_WowTurtle.bat. Ensuite, joue avec WowTurtle.exe.
+
+5. DEMARRAGE
+   Demarre le serveur : les fichiers SQL du module s'appliquent tout seuls.
+   La premiere fois est plus longue. S'il y a un probleme, regarde Errors.log.
+
+ANNULER
+   - Ferme le serveur et le jeu.
+   - Double-clique :  server-data\ANNULER-CARTES.bat
+   - Remets ta copie de la base acore_world, ton ancien dossier du module et
+     tes anciens patchs.
+   - Tu n'avais pas de module avant ? Enleve-le du dossier modules et recompile.
+
+Plus de details : LISEZMOI.md
